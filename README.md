@@ -2,7 +2,7 @@
 
 # 📰 Outbrain Click Prediction
 
-### Ranking Ads by Click Probability Using Bayesian Smoothed CTR — Score 0.638
+### Ranking Ads by Click Probability Using Bayesian Smoothed CTR
 
 [![Kaggle Competition](https://img.shields.io/badge/Kaggle-Competition-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/competitions/outbrain-click-prediction)
 [![R](https://img.shields.io/badge/R-data.table-276DC3?style=for-the-badge&logo=r&logoColor=white)](https://rdatatable.gitlab.io/data.table/)
